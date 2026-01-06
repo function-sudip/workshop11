@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\components\\pages\\usermanagement.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:components\\pages\\usermanagement.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\model\\userdisplaymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:model\\userdisplaymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\model\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:model\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\common\\serviceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:common\\serviceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|c:\\users\\spade\\onedrive - islington college pvt. ltd\\year 3\\dot net\\project\\workshop11\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B465AD03-E230-43F2-A98C-2D7852EEC605}|Workshop11.csproj|solutionrelative:entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T04:34:02.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Service\\UserService.cs",
+              "RelativeDocumentMoniker": "Service\\UserService.cs",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Service\\UserService.cs",
+              "RelativeToolTip": "Service\\UserService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T04:31:08.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Service\\IUserService.cs",
+              "RelativeDocumentMoniker": "Service\\IUserService.cs",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Service\\IUserService.cs",
+              "RelativeToolTip": "Service\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T04:30:02.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T04:26:52.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T04:10:14.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T04:34:20.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserManagement.razor",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Components\\Pages\\UserManagement.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\UserManagement.razor",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Components\\Pages\\UserManagement.razor",
+              "RelativeToolTip": "Components\\Pages\\UserManagement.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T04:32:17.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Components\\Routes.razor",
+              "RelativeToolTip": "Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T04:21:26.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserDisplayModel.cs",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Model\\UserDisplayModel.cs",
+              "RelativeDocumentMoniker": "Model\\UserDisplayModel.cs",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Model\\UserDisplayModel.cs",
+              "RelativeToolTip": "Model\\UserDisplayModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T04:25:12.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Model\\UserViewModel.cs",
+              "RelativeDocumentMoniker": "Model\\UserViewModel.cs",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Model\\UserViewModel.cs",
+              "RelativeToolTip": "Model\\UserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T04:24:00.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "Components\\_Imports.razor",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Components\\_Imports.razor",
+              "RelativeToolTip": "Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T04:21:28.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Entities\\User.cs",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Entities\\User.cs",
+              "RelativeToolTip": "Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T04:20:46.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ServiceResult.cs",
+              "DocumentMoniker": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Common\\ServiceResult.cs",
+              "RelativeDocumentMoniker": "Common\\ServiceResult.cs",
+              "ToolTip": "C:\\Users\\spade\\OneDrive - Islington College Pvt. Ltd\\year 3\\dot net\\Project\\Workshop11\\Common\\ServiceResult.cs",
+              "RelativeToolTip": "Common\\ServiceResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T04:19:49.23Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

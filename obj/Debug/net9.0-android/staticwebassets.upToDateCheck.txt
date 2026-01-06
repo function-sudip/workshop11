@@ -1,0 +1,8 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\index.html
+C:\Users\spade\OneDrive - Islington College Pvt. Ltd\year 3\dot net\Project\Workshop11\wwwroot\css\app.css
+C:\Users\spade\OneDrive - Islington College Pvt. Ltd\year 3\dot net\Project\Workshop11\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Users\spade\OneDrive - Islington College Pvt. Ltd\year 3\dot net\Project\Workshop11\wwwroot\css\bootstrap\bootstrap.min.css.map
+C:\Users\spade\OneDrive - Islington College Pvt. Ltd\year 3\dot net\Project\Workshop11\wwwroot\index.html
